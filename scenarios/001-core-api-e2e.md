@@ -21,7 +21,7 @@ data, PATCH a metadata field, create a second secret and search for it,
 ## Setup
 
 ```bash
-source ~/Documents/workspaces/lockbox/scenarios/helper/lib.sh
+source $HOME/code/lockbox/scenarios/helper/lib.sh
 build_binaries                          # builds lockbox + reencrypt to a temp dir
 unset LOCKBOX_ENCRYPTION_KEYS
 export LOCKBOX_ENCRYPTION_KEY="$(gen_key)"
