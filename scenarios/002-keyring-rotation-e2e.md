@@ -23,7 +23,7 @@ decrypt (proving the sweep actually rewrote the pre-rotation secret).
 ## Setup
 
 ```bash
-source ~/Documents/workspaces/lockbox/scenarios/helper/lib.sh
+source $HOME/code/lockbox/scenarios/helper/lib.sh
 build_binaries                 # builds lockbox + reencrypt to a temp dir
 KEY_A="$(gen_key)"
 KEY_B="$(gen_key)"
